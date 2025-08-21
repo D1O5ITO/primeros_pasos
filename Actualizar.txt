@@ -1,0 +1,3 @@
+cd /var/www/html/primeros_pasos
+sudo git pull
+para actualizar cada vez que sea clonado

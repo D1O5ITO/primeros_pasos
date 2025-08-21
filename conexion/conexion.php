@@ -1,5 +1,5 @@
 <?php
-$servidor = "192.168.190.128";  // IP del servidor Ubuntu
+$servidor = "192.168.11.23";  // IP del servidor Ubuntu
 $usuario = "zea";               // Usuario creado en MySQL Ubuntu
 $password = "Admin2025";        // Contraseña del usuario
 $base_de_datos = "biblioteca_db";
